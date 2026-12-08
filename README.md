@@ -2,6 +2,8 @@
 
 A high-performance data inspection, profiling, quality analysis, SQL exploration, and visualization platform built with React, Tailwind CSS, FastAPI, and DuckDB.
 
+![DataPeek Banner](screenshots/banner.png)
+
 ## Features
 
 - **Workspace Overview**: Dataset metadata (`File Type`, `Encoding`, `Size`, `Rows`, `Cols`, `Completeness`, `Duplicates`, `Missing Cells`) and a 6-row data preview.
@@ -11,6 +13,29 @@ A high-performance data inspection, profiling, quality analysis, SQL exploration
 - **Visualizations**: Multi-chart Overview Dashboard and Custom Chart Builder supporting Histogram, Bar, Line, Scatter, Box Plot, Pie/Donut, Correlation Heatmap, and Missingness Heatmap with filters and SVG/PNG/CSV export.
 - **Reports & Exports**: One-click Dataset Health Report with recommendations, standalone HTML report export, print-to-PDF support, and per-column statistics CSV export.
 - **Light & Dark Mode**: Full theme polarity switching persisted in `localStorage`.
+
+## Screenshots
+
+### Home & Dataset Ingestion (Dark Mode)
+![DataPeek Home](screenshots/Homepage_Dark.png)
+
+### Dataset Overview (Light Mode)
+![DataPeek Overview](screenshots/Overview_Light.png)
+
+### Data Schema, Column Statistics & Quick Visualize (Dark Mode)
+![DataPeek Schema](screenshots/Schema_Dark.png)
+
+### Data Quality Analyzer (Light Mode)
+![DataPeek Quality](screenshots/Quality_Light.png)
+
+### Visualizations Dashboard (Dark Mode)
+![DataPeek Visualizations](screenshots/Visualizations_Dark.png)
+
+### SQL & Data Explorer (Dark Mode)
+![DataPeek SQL and Data Explorer](screenshots/Explorer_Dark.png)
+
+### Reports & Exports (Light Mode)
+![DataPeek Reports](screenshots/Reports_Light.png)
 
 ## Project Structure
 
