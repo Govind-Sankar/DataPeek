@@ -1,0 +1,19 @@
+user_id,tenure_months,monthly_charges,total_charges,support_tickets,contract_type,autopay,senior_citizen,churned
+USR-01,24,65.0,1560.0,1,Month-to-month,true,0,No
+USR-02,48,85.5,4104.0,0,Two year,true,0,No
+USR-03,3,95.0,285.0,4,Month-to-month,false,1,Yes
+USR-04,36,70.0,2520.0,1,One year,true,0,No
+USR-05,60,90.0,5400.0,0,Two year,true,0,No
+USR-06,2,89.0,,3,Month-to-month,false,0,Yes
+USR-07,18,55.0,990.0,1,One year,true,0,No
+USR-08,42,78.0,3276.0,0,Two year,true,0,No
+USR-09,6,82.0,492.0,2,Month-to-month,false,1,Yes
+USR-10,30,60.0,1800.0,1,One year,true,0,No
+USR-11,54,92.0,4968.0,0,Two year,true,0,No
+USR-12,,74.5,1117.5,1,Month-to-month,true,0,No
+USR-13,40,68.0,2720.0,0,One year,true,0,No
+USR-14,1,110.0,110.0,5,Month-to-month,false,1,Yes
+USR-15,28,72.0,2016.0,1,One year,true,0,No
+USR-16,12,600.0,7200.0,1,Month-to-month,true,0,No
+USR-17,33,66.5,2194.5,0,One year,true,0,No
+USR-18,45,80.0,3600.0,0,Two year,true,0,No

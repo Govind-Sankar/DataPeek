@@ -1,0 +1,15 @@
+order_id,customer_id,order_date,category,quantity,unit_price,total_amount,payment_method,status
+ORD-5001,CUST-88,2026-11-01,Electronics,1,799.99,799.99,card,completed
+ORD-5002,CUST-14,2026-11-01,Books,3,19.50,58.50,upi,completed
+ORD-5003,CUST-42,2026-11-02,Electronics,2,149.00,298.00,card,completed
+ORD-5004,,2026-11-02,Home,1,85.00,85.00,,pending
+ORD-5005,CUST-19,03/11/2026,Apparel,4,35.00,140.00,wallet,completed
+ORD-5006,CUST-88,2026-11-04,Electronics,1,799.99,799.99,card,completed
+ORD-5007,CUST-55,2026-11-05,Electronics,1,1299.00,1299.00,card,refunded
+ORD-5008,CUST-63,2026-11-06,Books,0,24.00,0.00,upi,cancelled
+ORD-5009,CUST-71,2026-11-07,Home,-1,50.00,-50.00,card,refunded
+ORD-5010,CUST-14,2026-11-08,Books,2,19.50,39.00,upi,completed
+ORD-5011,CUST-92,2026-11-09,Apparel,,42.00,,card,completed
+ORD-5012,CUST-31,2026-11-10,Electronics,1,499.00,499.00,netbanking,completed
+ORD-5013,CUST-14,2026-11-11,Electronics,1,299.00,299.00,upi,completed
+ORD-5014,CUST-14,2026-11-12,Electronics,1,299.00,299.00,upi,completed
