@@ -18,4 +18,4 @@ CORS_ORIGINS = [
     for origin in os.getenv("CORS_ORIGINS", _DEFAULT_ORIGINS).split(",")
     if origin.strip()
 ]
-CORS_ORIGIN_REGEX = os.getenv("CORS_ORIGIN_REGEX", r"https://.*\.pages\.dev")
+CORS_ORIGIN_REGEX = os.getenv("CORS_ORIGIN_REGEX", "")
